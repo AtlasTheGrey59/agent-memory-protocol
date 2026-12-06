@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/AtlasTheGrey59/agent-memory-protocol/schema.json",
+  "title": "AgentMemoryBlock",
+  "type": "object",
+  "required": ["memory"],
+  "additionalProperties": false,
+  "properties": {
+    "memory": {
+      "type": "object",
+      "required": ["facts", "decisions", "open_tasks"],
+      "additionalProperties": false,
+      "properties": {
+        "facts": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "decisions": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "open_tasks": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "context": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
