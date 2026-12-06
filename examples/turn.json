@@ -1,0 +1,15 @@
+{
+  "memory": {
+    "facts": [
+      "Protocol stores facts, decisions, and open tasks",
+      "Preferred license is MIT"
+    ],
+    "decisions": [
+      "Emit one JSON object at the end of each response"
+    ],
+    "open_tasks": [
+      "Validate blocks against schema.json before re-injection"
+    ],
+    "context": "Lightweight persistent memory for long-running agents"
+  }
+}
